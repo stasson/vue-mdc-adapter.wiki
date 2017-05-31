@@ -24,7 +24,7 @@
 | mdc-typography        | alpha |       |                                    |
 
 
-| directices            | code  |  doc  | comments                           |
+| directives            | code  |  doc  | comments                           |
 | --------------------- | ----- | ----- | ---------------------------------- |
 | v-mdc-ripple	        | alpha |       |                                    |
 
