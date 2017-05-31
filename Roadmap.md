@@ -1,4 +1,4 @@
-## Checklist
+## Components Checklist
 
 | component             | code  |  doc  | comments                           |
 | --------------------- | ----- | ----- | -----------------------------------|
@@ -22,10 +22,6 @@
 | mdc-textfield	        | alpha |       |                                    |
 | mdc-toolbar	        |       |       |                                    |
 | mdc-typography        | alpha |       |                                    |
-
-
-| directices            | code  |  doc  | comments                           |
-| --------------------- | ----- | ----- | ---------------------------------- |
 | v-mdc-ripple	        | alpha |       |                                    |
 
 
