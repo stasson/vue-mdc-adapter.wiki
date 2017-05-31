@@ -4,8 +4,8 @@
 **vue_mdc_adapter** is a [Vue.JS](https://vuejs.org) plugin providing adapters for MDC, Google's 
 [Material Component for the Web](https://material.io/components/web/) library.
 
-![vue_mdc_adapter logo](/img/logo.png)
-
+<p align="center"><img width="200"
+src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo"></p>
 
 The idea behind this project is to implement material design on top of MDC with 
 full Javascript support for ripples, animations... The wish is to provide 
@@ -17,4 +17,4 @@ The approach is to use foundations and write adapters as described in the
 and to follow the [Vue.JS component style guide](https://github.com/pablohpsilva/vuejs-component-style-guide) 
 as much as possible.
 
-the project aims to target dektop, web apps and hybrid apps. 
+The library targets dektop, web apps and hybrid apps. It'll be available as a npm package, standalone downloads and on a CDN.
