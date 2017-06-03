@@ -5,8 +5,8 @@
 - [x] mdc-button  
 - [x] mdc-card  
 - [x] mdc-checkbox  
-- [x] mdc-dialog        
-- [ ] mdc-drawer  
+- [ ] mdc-dialog        
+- [x] mdc-drawer  
 - [x] mdc-fab  
 - [x] mdc-grid-list  
 - [x] mdc-icon-toggle  
@@ -20,7 +20,7 @@
 - [x] mdc-switch  
 - [x] mdc-tabs  
 - [x] mdc-textfield  
-- [ ] mdc-toolbar  
+- [x] mdc-toolbar  
 - [x] mdc-typography  
 - [x] v-mdc-ripple  
 
