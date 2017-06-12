@@ -15,7 +15,7 @@ alpha | beta | RC |
 | mdc-card	        | alpha |       |                                    |
 | mdc-checkbox	        | alpha |       |                                    |
 | mdc-dialog	        | alpha |       |                                    |
-| mdc-drawer	        |       |       |                                    |
+| mdc-drawer	        | alpha |       |                                    |
 | mdc-fab	        | alpha |       |                                    |
 | mdc-grid-list	        | alpha |       |                                    |
 | mdc-icon-toggle	| alpha |       |                                    |
@@ -29,7 +29,7 @@ alpha | beta | RC |
 | mdc-switch	        | alpha |       |                                    |
 | mdc-tabs	        |       |       |                                    |
 | mdc-textfield	        | alpha |       |                                    |
-| mdc-toolbar	        |       |       |                                    |
+| mdc-toolbar	        | alpha |       |                                    |
 | mdc-typography        | alpha |       |                                    |
 | v-mdc-ripple	        | alpha |       |                                    |
 
