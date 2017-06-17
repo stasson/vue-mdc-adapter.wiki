@@ -29,7 +29,7 @@
 
 - [ ] mdc-button  
 - [ ] mdc-card  
-- [ ] mdc-checkbox  
+- [x] mdc-checkbox  
 - [ ] mdc-dialog        
 - [ ] mdc-drawer  
 - [ ] mdc-fab  
@@ -41,7 +41,7 @@
 - [ ] mdc-menu  
 - [ ] mdc-radio  
 - [ ] mdc-select  
-- [ ] mdc-snackbar  
+- [x] mdc-snackbar  
 - [ ] mdc-switch  
 - [ ] mdc-tabs  
 - [ ] mdc-textfield  
