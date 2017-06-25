@@ -7,9 +7,12 @@
 <p align="center"><img width="200"
 src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo"></p>
 
-The idea behind this project is to implement material design on top of MDC with 
-full Javascript support for ripples, animations... The wish is to provide 
-components as simple to use as possible, while sticking to the _Vue Spirit_: 
+The idea behind this project is to provide a __Vue__ Plugin implementing material design on top of MDC 
+with full Javascript support for ripples, animations... The goal is not to provide a UI framework, 
+but to provide the building blocks for apps components. 
+
+The wish is to implement, for each MDC component, a Vue adapter 
+with a an API (props, slots events) as simple to use as possible, while sticking to the _Vue Spirit_: 
 approachable, versatile, performant.
 
 The approach is to use foundations and write adapters as described in the 
