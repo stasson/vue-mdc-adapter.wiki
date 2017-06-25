@@ -1,5 +1,8 @@
-## Vue MDC Adapter
+> This Project is under development:  
+> The Vue components API is not frozzen and there may be breaking changes until beta.
+> Do not hesitate to open issue for feedback or bugs though.
 
+## Vue MDC Adapter
 
 **vue_mdc_adapter** is a [Vue.JS](https://vuejs.org) plugin providing adapters for MDC, Google's 
 [Material Component for the Web](https://material.io/components/web/) library.
@@ -21,3 +24,6 @@ and to follow the [Vue.JS component style guide](https://github.com/pablohpsilva
 as much as possible.
 
 The library targets dektop, web apps and hybrid apps. It'll be available as a npm package, standalone downloads and on a CDN.
+
+
+
