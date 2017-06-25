@@ -1,5 +1,43 @@
-## Components Development Guidelines
+## Project Development Status
 
+check project and component development status on the [Projects pages](https://github.com/stasson/vue-mdc-adapter/projects)
+
+
+## Development Setup
+
+> probably better to align on node 6.11 & npm 3.10.10.
+```shell
+nvm install 6.11.0
+nvm alias default 6.11.0
+```
+
+> the get the repo and start the dev server
+```shell
+# clone 
+git clone https://github.com/stasson/vue-mdc-adapter.git
+cd vue-mdc-adapter
+
+# dev build
+npm install
+npm run dev
+```
+
+> before submitting check it's working in preview and then check production build is fine
+```shell
+# verify production build
+
+# ./dist build ( for npm umd distribution and unpkg cdn disribution)
+npm run build-dist
+
+# ./docs build (for preview site)
+npm run build-docs
+
+# or build all with 
+npm run build
+```
+
+
+## Components Development Guidelines
 
 ### naming
 
@@ -10,10 +48,28 @@
   where _feature_ matches the  pkg name of the component being wrapped: 
   `@material/[feature]`
 
+
 ### component design and code
 
 - follow [vuejs-component-style-guide](https://pablohpsilva.github.io/vuejs-component-style-guide/#/) as much as possible
+
+- each feature `components/[feature]` package shall be a vue plugin and export the components as well.
+
+```javascript
+// components/[feature]/index.js
+import VueMDCXyz from './mdc-xyz'
+
+export {VueMDCXyz}
+
+export default {
+  install (vm) {
+    vm.component('mdc-xyz', VueMDCXyz)
+  }
+}
+```
+
 - when adapting an mdc component do not wrap the mdc component, implement the mdc foundation
+
 - when importing foundation from @material/xxx, import from the foundation module instead of pullingthe full package  
   __don't__  
   ~~`import { MDCCheckboxFoundation } from '@material/checkbox'`~~    
@@ -22,7 +78,6 @@
 
 
 ### Doc
-_TODO_
 
-### Bundles
-_TODO_
+- update the README.md from the feature package
+- update the doc/demo demo page
