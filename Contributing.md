@@ -1,7 +1,7 @@
-## Project Development Status
 
-check project and component development status on the [Projects pages](https://github.com/stasson/vue-mdc-adapter/projects)
+- Check project and component development status on the [Projects pages](https://github.com/stasson/vue-mdc-adapter/projects)
 
+- To contribute, follow github [fork & pull request](https://guides.github.com/activities/forking/) workflow 
 
 ## Development Setup
 
@@ -11,18 +11,15 @@ nvm install 6.11.0
 nvm alias default 6.11.0
 ```
 
-> the get the repo and start the dev server
+> get the repo and start the development server
 ```shell
-# clone 
 git clone https://github.com/stasson/vue-mdc-adapter.git
 cd vue-mdc-adapter
-
-# dev build
 npm install
 npm run dev
 ```
 
-> before submitting check it's working in preview and then check production build is fine
+> before submitting for review, verify your code is working and the production build is fine
 ```shell
 # verify production build
 
@@ -35,7 +32,6 @@ npm run build-docs
 # or build all with 
 npm run build
 ```
-
 
 ## Components Development Guidelines
 
@@ -79,5 +75,5 @@ export default {
 
 ### Doc
 
-- update the README.md from the feature package
-- update the doc/demo demo page
+- create/update the associated README.md if required
+- update the doc/demo pages
