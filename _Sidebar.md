@@ -1,9 +1,9 @@
 # Vue MDC Adapter'
 
-## [Home]
-## [Contributing]
-## [Roadmap]
-
+## [Home](home)
+## [Contributing](contributing)
+## [Roadmap](roadmap)
+## [Components](components)
 - [Button](components#button)
 - [Cards](components#cards)
 - [Checkbox](components#checkbox)
