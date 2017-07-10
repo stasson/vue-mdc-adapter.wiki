@@ -1,7 +1,7 @@
 ## Components
 
 - [Button](components#button)
-- [Card](components#card)
+- [Cards](components#cards)
 - [Checkbox](components#checkbox)
 - [Dialog](components#dialog)
 - [Drawer](components#drawer)
