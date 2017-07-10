@@ -1,5 +1,5 @@
-> This Project is under development:  
-> The Vue components API is not frozzen and there may be breaking changes until beta.
+> This Project is under development:
+> The Vue components API is not frozen and there may be breaking changes until beta.
 > Do not hesitate to open issue for feedback or bugs though.
 
 ## Vue MDC Adapter
@@ -9,6 +9,12 @@
 
 <p align="center"><img width="200"
 src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo"></p>
+
+- [Preview](https://stasson.github.io/vue-mdc-adapter)  
+- [Roadmap](roadmap)  
+- [Contributing](contributing)  
+- [Components](components)  
+
 
 The idea behind this project is to provide a __Vue__ Plugin implementing material design on top of MDC 
 with full Javascript support for ripples, animations... The goal is not to provide a UI framework, 
