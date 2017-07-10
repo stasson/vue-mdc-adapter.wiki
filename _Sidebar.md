@@ -1,6 +1,6 @@
-## Components
+# Components
 
-- [Button](../components#button)
+## [Button](../components#button)
 - [Card](../components#card)
 - [Checkbox](../components#checkbox)
 - [Dialog](../components#dialog)
