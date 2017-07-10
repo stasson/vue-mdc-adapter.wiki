@@ -2,6 +2,7 @@
 [Preview](https://stasson.github.io/vue-mdc-adapter)  
 [Roadmap](roadmap)  
 [Contributing](contributing)  
+[Components](components)  
 ---
 [Button](components#button)  
 [Cards](components#cards)  
