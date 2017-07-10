@@ -1,8 +1,10 @@
-### [Home](home)  
-### [Preview](https://stasson.github.io/vue-mdc-adapter)  
-### [Roadmap](roadmap)  
-### [Contributing](contributing)  
-### [Components](components)  
+### Vue MDC Adapter  
+[Home](home)  
+[Preview](https://stasson.github.io/vue-mdc-adapter)  
+[Roadmap](roadmap)  
+[Contributing](contributing)  
+
+### Components  
 [Button](components#button)  
 [Cards](components#cards)  
 [Checkbox](components#checkbox)  
