@@ -4,16 +4,17 @@
 
 ## Vue MDC Adapter
 
+<img align="left" width="100"
+src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo">
+
+[Preview](https://stasson.github.io/vue-mdc-adapter)  
+[Roadmap](roadmap)  
+[Contributing](contributing)  
+[Components](components)  
+<br>
+
 **vue_mdc_adapter** is a [Vue.JS](https://vuejs.org) plugin providing adapters for MDC, Google's 
 [Material Component for the Web](https://material.io/components/web/) library.
-
-<p align="center"><img width="200"
-src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo"></p>
-
-- [Preview](https://stasson.github.io/vue-mdc-adapter)  
-- [Roadmap](roadmap)  
-- [Contributing](contributing)  
-- [Components](components)  
 
 
 The idea behind this project is to provide a __Vue__ Plugin implementing material design on top of MDC 
