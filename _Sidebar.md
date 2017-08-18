@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Contributing](Contributing)
-* Components
-  * [Button](Button)
-  * [Card](Card)
+---
+
+* [Button](Button)
+* [Card](Card)
