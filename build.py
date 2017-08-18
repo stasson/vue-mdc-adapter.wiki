@@ -23,7 +23,8 @@ components.sort()
 
 with open('_Sidebar.md',"w") as sidebar:
 	sidebar.write("- [{0}]({0})\n".format('Home'))
+	sidebar.write("- [{0}]({1})\n".format('Home','https://stasson.github.io/vue-mdc-adapter/'))
 	sidebar.write("- [{0}]({0})\n".format('Contributing'))
-	
+	sidebar.write("  \n")
 	for component in components:
 		sidebar.write("- [{0}]({0})\n".format(component))

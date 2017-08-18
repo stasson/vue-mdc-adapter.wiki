@@ -8,9 +8,7 @@
 src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo">
 
 [Preview](https://stasson.github.io/vue-mdc-adapter)  
-[Roadmap](roadmap)  
 [Contributing](contributing)  
-[Components](components)  
 <br>
 
 **vue_mdc_adapter** is a [Vue.JS](https://vuejs.org) plugin providing adapters for MDC, Google's 
