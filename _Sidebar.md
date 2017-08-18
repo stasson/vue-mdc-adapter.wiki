@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Home](https://stasson.github.io/vue-mdc-adapter/)
+* [Preview](https://stasson.github.io/vue-mdc-adapter/)
 * [Contributing](Contributing)
 ---  
 * [Button](Button)
