@@ -5,7 +5,7 @@
 <img width="150"
 src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo">
 
-## a [Vue.JS](https://vuejs.org) wrapper around Google's [Material Component for the Web](https://material.io/components/web/) library.
+### A [Vue.JS](https://vuejs.org) wrapper around Google's [Material Component for the Web](https://material.io/components/web/) library.
 
 The idea behind this **vue_mdc_adapter** is to provide for each MDC component, an MDC foundation based Vue component: 
 - following [MDC's framework integration guidelines](https://material.io/components/web/docs/framework-integration/),
