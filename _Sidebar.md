@@ -1,1 +1,1 @@
-- [Button](components/Button)
+- [Button](Button)
