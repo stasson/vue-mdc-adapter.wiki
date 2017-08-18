@@ -7,10 +7,6 @@
 <img align="left" width="100"
 src="https://github.com/stasson/vue-mdc-adapter/wiki/img/logo.png" alt="vue_mdc_adapter logo">
 
-[Preview](https://stasson.github.io/vue-mdc-adapter)  
-[Contributing](contributing)  
-<br>
-
 **vue_mdc_adapter** is a [Vue.JS](https://vuejs.org) plugin providing adapters for MDC, Google's 
 [Material Component for the Web](https://material.io/components/web/) library.
 
