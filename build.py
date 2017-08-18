@@ -12,6 +12,6 @@ for root, dirs, files in os.walk('./vue-mdc-adapter/src/components'):
 	for file in files:
 		if (file == ('README.md')):
 			path = os.path.join(root,file) 
-			target = '_' + upperCamel(os.path.basename(root))  + '.md'
+			target = upperCamel(os.path.basename(root))  + '.md'
 			shutil.copy(path,target)			
 
