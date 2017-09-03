@@ -10,7 +10,7 @@ def upperCamel(str):
 components = []
 
 # copy readme files
-for root, dirs, files in os.walk('./vue-mdc-adapter/src/components'):
+for root, dirs, files in os.walk('./vue-mdc-adapter/components'):
 	for file in files:
 		if (file == ('README.md')):
 			path = os.path.join(root,file) 
