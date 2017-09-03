@@ -1,6 +1,6 @@
 > Most of the MDC component are now supported (v0.0.35). 
 
-> The Focus is now on validation and keeping up with MDC updates.
+> The Focus on validation and keeping up with MDC updates.
 
 
 # A [Vue.JS](https://vuejs.org) wrapper around Google's [Material Component for the Web](https://material.io/components/web/).
