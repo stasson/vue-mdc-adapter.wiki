@@ -9,6 +9,7 @@
 * [Drawer](Drawer)
 * [Fab](Fab)
 * [GridList](GridList)
+* [Icon](Icon)
 * [IconToggle](IconToggle)
 * [LayoutGrid](LayoutGrid)
 * [LinearProgress](LinearProgress)

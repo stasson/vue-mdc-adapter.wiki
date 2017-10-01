@@ -26,9 +26,7 @@ var vm = new Vue({
 
 | prop | Type | Default | Description |
 |-------|------|---------|-------------|
-|`href`|String|| button link |
 |`disabled`|String|| disable the button |
-|`icon`|String|| optional icon button |
 |`raised`| Boolean|| a contained button that is elevated upon the surface  (*)|
 |`unelevated`| Boolean|| a contained button that is flush with the surface (*)|
 |`stroked`| Boolean|| a contained button that is flush with the surface and has a visible border(*)|
@@ -46,8 +44,6 @@ var vm = new Vue({
 <mdc-button>Baseline</mdc-button>
 <mdc-button compact>Compact</mdc-button>
 <mdc-button dense>Dense</mdc-button>
-<mdc-button primary>Primary</mdc-button>
-<mdc-button accent>Secondary</mdc-button>
 ```
 
 ### Raised Button
@@ -56,8 +52,6 @@ var vm = new Vue({
 <mdc-button raised>Baseline</mdc-button>
 <mdc-button raised compact>Compact</mdc-button>
 <mdc-button raised dense>Dense</mdc-button>
-<mdc-button raised primary>Primary</mdc-button>
-<mdc-button raised accent>Secondary</mdc-button>
 ```
 
 ### Uneleveted buttons
@@ -66,19 +60,14 @@ var vm = new Vue({
 <mdc-button unelevated>Baseline</mdc-button>
 <mdc-button unelevated compact>Compact</mdc-button>
 <mdc-button unelevated dense>Dense</mdc-button>
-<mdc-button unelevated primary>Primary</mdc-button>
-<mdc-button unelevated accent>Secondary</mdc-button>
 ```
 
-### link buttons
-
-Set the href attribute to render a link button
+### Icon buttons
 
 ```html
-<mdc-button href="#">Home</mdc-button>
+<mdc-button ><mdc-icon icon="favorite"></mdc-icon>like</mdc-button>
 ```
 
 ### Reference
-- https://material-components-web.appspot.com/button.html
 - https://material.io/guidelines/components/buttons.html
 
