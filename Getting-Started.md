@@ -1,8 +1,11 @@
-## Getting Started
-
-
 ### CDN
 
+> Quick start with vue-cli
+
+```bash
+npm install -g vue-cli 
+vue init stasson/vue-mdc-adapter-simple my-project
+```
 ```html
 <head>
   <!-- import reset material icons, fonts and vue-mdc-adapter stylesheets -->
@@ -19,14 +22,6 @@
   <!-- vue mdc markup -->
 <body>
 ```
-> Quick start with vue-cli
-
-```bash
-npm install -g vue-cli 
-vue init stasson/vue-mdc-adapter-simple my-project
-```
-
-
 ### Webpack/Rollup
 
 ```bash
