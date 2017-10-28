@@ -1,5 +1,6 @@
 * [Home](Home)
-* [Preview](https://stasson.github.io/vue-mdc-adapter/)
+* [Demo](https://stasson.github.io/vue-mdc-adapter/)
+* [Getting Started](Components)
 * [Contributing](Contributing)
 ---  
 * [Button](Button)
@@ -11,6 +12,7 @@
 * [GridList](GridList)
 * [Icon](Icon)
 * [IconToggle](IconToggle)
+* [LayoutApp](LayoutApp)
 * [LayoutGrid](LayoutGrid)
 * [LinearProgress](LinearProgress)
 * [List](List)

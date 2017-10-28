@@ -7,8 +7,7 @@
 
 > probably better to align on node 6.11 & npm 3.10.10.
 ```shell
-nvm install 6.11.0
-nvm alias default 6.11.0
+nvm install --lts=boron
 ```
 
 > get the repo and start the development server
@@ -22,16 +21,16 @@ npm run dev
 > before submitting for review, verify your code is working and the production build is fine
 ```shell
 # verify production build
-
-# ./dist build ( for npm umd distribution and unpkg cdn disribution)
-npm run build-dist
-
-# ./docs build (for preview site)
-npm run build-docs
-
-# or build all with 
 npm run build
 ```
+
+> repo is setup to follow conventional git commit and comitizen:
+```bash
+# commit with
+git cz
+```
+
+> linters are setup to follow `recommended` options
 
 ## Components Development Guidelines
 
@@ -72,8 +71,12 @@ export default {
   do  
   `import MDCCheckboxFoundation from '@material/checkbox/foundation'`  
 
+- component option should have a name: `mdc-xyz`
+
+
 
 ### Doc
 
-- create/update the associated README.md if required
-- update the doc/demo pages
+- create/update the associated README.md when needed 
+- create/update the associated demo.vue when needed
+

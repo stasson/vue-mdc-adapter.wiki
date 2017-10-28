@@ -1,4 +1,4 @@
-## Textfield
+## Usage
 
 ### Single-line
 ```html
@@ -32,18 +32,20 @@ var vm = new Vue({
 ```
 
 ### Validation
-
+```html
 <mdc-textfield type="password" label="Password"
   required minlength=8 maxlength=10
   helptext="passord must be 8 to 10 characters"
   helptext-persistent helptext-validation
   v-model="password" />
+```
 
 ### props
 
 | props | Type | default | Description |
 |-------|------|---------|-------------|
 |`v-model`| String || binds textfield value |
+|`dense`| Boolean | | compresses the textfield to make it slightly smaller |
 |`label`| String | | hint text |
 |`helptext`| String | |  help text |
 |`helptext-persistent`| Boolean | | whether help text is persistent |
@@ -60,5 +62,5 @@ var vm = new Vue({
 
 
 ### Reference
-- https://material.io/components/web/catalog/input-controls/text-fields/
+- <https://material.io/components/web/catalog/input-controls/text-fields>
 
